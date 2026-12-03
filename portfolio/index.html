@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio de Lucas Martin, étudiant fictif en BTS SIO option SISR.">
+  <title>Lucas Martin | Portfolio BTS SIO SISR</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="hero" id="accueil">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a class="brand" href="#accueil">LM<span>.</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul class="nav-links" id="menu">
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#stages">Stages</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#veille">Veille</a></li>
+        <li><a href="#documentation">Documentation</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content container">
+      <div>
+        <p class="eyebrow">BTS SIO · Option SISR · Portfolio fictif</p>
+        <h1>Lucas Martin</h1>
+        <p class="hero-lead">Étudiant en services informatiques aux organisations, orienté systèmes, réseaux et cybersécurité.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projets">Voir mes réalisations</a>
+          <a class="button secondary" href="#contact">Me contacter</a>
+        </div>
+      </div>
+      <figure class="hero-illustration">
+        <img src="images/avatar-lucas.svg" alt="Illustration de Lucas Martin devant une infrastructure réseau">
+      </figure>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="section container" id="profil">
+      <div class="section-heading">
+        <p class="eyebrow">01 · Profil</p>
+        <h2>Administrer des infrastructures utiles et sécurisées</h2>
+      </div>
+      <div class="two-columns">
+        <div>
+          <p>Je suis Lucas Martin, étudiant fictif en deuxième année de BTS SIO, spécialité Solutions d’Infrastructure, Systèmes et Réseaux. J’apprécie la conception d’environnements fiables, documentés et simples à exploiter.</p>
+          <p>Mon objectif est d’intégrer une équipe informatique en tant qu’administrateur systèmes et réseaux junior, avec une appétence pour la supervision, l’automatisation et la sécurité opérationnelle.</p>
+        </div>
+        <aside class="info-card" aria-label="Informations de profil">
+          <dl>
+            <div><dt>Localisation</dt><dd>Lannion, Bretagne</dd></div>
+            <div><dt>Formation</dt><dd>BTS SIO option SISR</dd></div>
+            <div><dt>Disponibilité</dt><dd>Alternance ou emploi junior</dd></div>
+            <div><dt>Centres d’intérêt</dt><dd>Réseaux, Linux, cybersécurité, automatisation</dd></div>
+          </dl>
+        </aside>
+      </div>
+
+      <div class="skills-grid" aria-label="Compétences techniques">
+        <article class="skill-card"><h3>Systèmes</h3><p>Debian, Ubuntu Server, Windows Server, Active Directory, Samba AD, gestion des services.</p></article>
+        <article class="skill-card"><h3>Réseaux</h3><p>IPv4/IPv6, VLAN, routage, DHCP, DNS, NAT, VPN, Wi-Fi d’entreprise.</p></article>
+        <article class="skill-card"><h3>Cybersécurité</h3><p>OPNsense, pare-feu, MFA, durcissement, collecte de journaux, Wazuh et sensibilisation.</p></article>
+        <article class="skill-card"><h3>Automatisation</h3><p>Bash, PowerShell, Python, Git, Docker Compose et documentation Markdown.</p></article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="parcours">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">02 · Parcours</p>
+          <h2>Une progression vers l’administration d’infrastructures</h2>
+        </div>
+        <ol class="timeline">
+          <li>
+            <div class="timeline-date">2024 — 2026</div>
+            <div><h3>BTS Services Informatiques aux Organisations · Option SISR</h3><p>Lycée Félix Le Dantec, Lannion. Administration des systèmes et réseaux, cybersécurité, support aux utilisateurs et conduite de projets.</p></div>
+          </li>
+          <li>
+            <div class="timeline-date">2024</div>
+            <div><h3>Baccalauréat technologique STI2D</h3><p>Spécialité systèmes d’information et numérique. Découverte de la programmation, de l’architecture réseau et du travail de projet.</p></div>
+          </li>
+          <li>
+            <div class="timeline-date">Depuis 2023</div>
+            <div><h3>Autoformation et laboratoire personnel</h3><p>Création de machines virtuelles, tests Proxmox, Docker, Linux, firewalling et outils de supervision dans un environnement isolé.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section container" id="stages">
+      <div class="section-heading">
+        <p class="eyebrow">03 · Expériences professionnelles</p>
+        <h2>Deux stages au contact des besoins réels</h2>
+      </div>
+      <div class="experience-grid">
+        <article class="experience-card">
+          <img src="images/stage-infranet.svg" alt="Illustration d'une équipe informatique et de serveurs">
+          <div class="card-content">
+            <p class="tag">Stage 1 · 2025 · 6 semaines</p>
+            <h3>Infranet Services — Technicien systèmes et réseaux stagiaire</h3>
+            <p>ESN fictive accompagnant des PME locales dans la gestion de leur parc informatique et de leurs infrastructures.</p>
+            <ul>
+              <li>Préparation et déploiement de postes Windows avec inventaire GLPI.</li>
+              <li>Participation à la migration d’un partage de fichiers vers un NAS sécurisé.</li>
+              <li>Création de procédures de prise en main à distance et de sauvegarde.</li>
+              <li>Support de premier niveau, qualification et suivi des tickets.</li>
+            </ul>
+            <p class="result"><strong>Résultat :</strong> amélioration de la traçabilité des incidents et mise à jour de 18 fiches de procédures.</p>
+          </div>
+        </article>
+        <article class="experience-card">
+          <img src="images/stage-mairie.svg" alt="Illustration d'un réseau reliant des bâtiments municipaux">
+          <div class="card-content">
+            <p class="tag">Stage 2 · 2026 · 6 semaines</p>
+            <h3>Ville de Keravel — Service numérique stagiaire</h3>
+            <p>Collectivité fictive gérant les postes, serveurs et réseaux de plusieurs services municipaux.</p>
+            <ul>
+              <li>Inventaire des équipements réseau et mise à jour des schémas d’implantation.</li>
+              <li>Configuration de VLAN utilisateurs, administration et téléphonie.</li>
+              <li>Déploiement de sondes Zabbix pour surveiller serveurs et équipements critiques.</li>
+              <li>Analyse de journaux et rédaction de recommandations de durcissement.</li>
+            </ul>
+            <p class="result"><strong>Résultat :</strong> supervision de 24 équipements et réduction du temps de détection des indisponibilités.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="projets">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">04 · Activités de projet</p>
+          <h2>Des réalisations techniques reproductibles</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card featured">
+            <img src="images/projet-supervision.svg" alt="Illustration d'un tableau de bord de supervision">
+            <div class="card-content">
+              <p class="tag">Projet de groupe · Supervision</p>
+              <h3>Centreon et Zabbix : supervision d’un SI pédagogique</h3>
+              <p>Conception d’une plateforme de supervision pour un environnement virtualisé : serveurs Linux et Windows, pare-feu et services web.</p>
+              <p><strong>Réalisations :</strong> installation des agents, seuils d’alerte, tableaux de bord, notifications e-mail, documentation d’exploitation et scénario de panne simulée.</p>
+              <div class="tech-list"><span>Zabbix</span><span>Linux</span><span>SNMP</span><span>Docker</span><span>Grafana</span></div>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="images/projet-reseau.svg" alt="Illustration d'une topologie réseau avec VLAN">
+            <div class="card-content">
+              <p class="tag">Projet individuel · Réseau</p>
+              <h3>Infrastructure segmentée pour une PME</h3>
+              <p>Étude et déploiement d’une maquette comprenant des VLAN métiers, un réseau invités isolé, du routage inter-VLAN contrôlé et un accès VPN.</p>
+              <p><strong>Livrables :</strong> plan d’adressage, schéma logique, règles OPNsense, matrice de flux et cahier de tests.</p>
+              <div class="tech-list"><span>OPNsense</span><span>VLAN</span><span>VPN WireGuard</span><span>DNS</span></div>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="images/projet-samba.svg" alt="Illustration d'un domaine Samba Active Directory">
+            <div class="card-content">
+              <p class="tag">Atelier technique · Systèmes</p>
+              <h3>Domaine Samba AD et postes clients</h3>
+              <p>Déploiement d’un contrôleur de domaine Samba AD avec DNS intégré, comptes utilisateurs, groupes, partages et stratégies de sécurité.</p>
+              <p><strong>Compétences mobilisées :</strong> DNS, authentification centralisée, droits NTFS, scripts de maintenance et sauvegarde de la configuration.</p>
+              <div class="tech-list"><span>Samba AD</span><span>Debian</span><span>Windows 11</span><span>PowerShell</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="veille">
+      <div class="section-heading">
+        <p class="eyebrow">05 · Veille technologique</p>
+        <h2>Cybersécurité et résilience des infrastructures</h2>
+      </div>
+      <div class="two-columns">
+        <div>
+          <p>Ma veille porte sur les moyens concrets de détecter les incidents, de réduire les surfaces d’attaque et d’améliorer la capacité de reprise après sinistre des petites organisations.</p>
+          <h3>Question de veille</h3>
+          <blockquote>Comment une PME peut-elle mettre en place une détection d’incidents efficace avec des outils accessibles et une équipe informatique réduite ?</blockquote>
+          <h3>Sources suivies</h3>
+          <ul class="source-list">
+            <li>ANSSI et recommandations de sécurité pour les organisations.</li>
+            <li>CERT-FR et bulletins d’alerte sur les vulnérabilités critiques.</li>
+            <li>Documentation Wazuh, Zabbix, Proxmox et OPNsense.</li>
+            <li>Flux RSS spécialisés : LeMagIT, LinuxFR et blogs de sécurité reconnus.</li>
+          </ul>
+        </div>
+        <aside class="veille-card">
+          <img src="images/veille-cyber.svg" alt="Illustration d'un bouclier protégeant une infrastructure informatique">
+          <h3>Synthèse récente</h3>
+          <p>La centralisation des journaux, combinée à des alertes hiérarchisées et à des procédures de réponse simples, constitue un premier niveau réaliste de détection pour une petite structure.</p>
+          <a href="#documentation" class="text-link">Consulter mes notes de veille →</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="documentation">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">06 · Documentation personnelle</p>
+          <h2>Capitaliser pour intervenir plus vite et plus sûrement</h2>
+        </div>
+        <div class="doc-grid">
+          <article class="doc-card"><h3>Procédure : création d’un VLAN</h3><p>Configuration du commutateur, interface OPNsense, règle de filtrage, DHCP et plan de validation.</p><span class="doc-meta">Réseaux · Markdown</span></article>
+          <article class="doc-card"><h3>Fiche : sauvegarde d’un serveur Linux</h3><p>Stratégie 3-2-1, script rsync, rotation des sauvegardes, restauration de test et journalisation.</p><span class="doc-meta">Systèmes · Bash</span></article>
+          <article class="doc-card"><h3>Guide : agent Zabbix</h3><p>Installation, chiffrement PSK, modèles, métriques utiles et diagnostic d’un agent non joignable.</p><span class="doc-meta">Supervision · Zabbix</span></article>
+          <article class="doc-card"><h3>Checklist : durcissement poste Windows</h3><p>Mises à jour, comptes, BitLocker, pare-feu, antivirus, restrictions et collecte des événements.</p><span class="doc-meta">Sécurité · Windows</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="contact-card">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Échangeons sur une opportunité</h2>
+          <p>Ce portfolio est un exemple pédagogique fictif. Les coordonnées ci-dessous sont également fictives.</p>
+        </div>
+        <div class="contact-details">
+          <a href="mailto:lucas.martin@example.net">lucas.martin@example.net</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn · Lucas Martin</a>
+          <span>Lannion · Bretagne</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container"><p>© 2026 Lucas Martin · Portfolio fictif BTS SIO option SISR · Réalisé en HTML et CSS.</p></div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      const opened = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!opened));
+      menu.classList.toggle('is-open');
+    });
+    menu.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+      menu.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
+</body>
+</html>
